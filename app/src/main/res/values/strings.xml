@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Smart Recorder</string>
+    <string name="accessibility_desc">يسمح هذا الإجراء لمسجل المكالمات الذكي بالتقاط أسماء جهات الاتصال المسجلة والبدء التلقائي للتسجيل عند إجراء أو تصفح مكالمات الواتساب أو الماسنجر أو الهاتف.</string>
+</resources>
